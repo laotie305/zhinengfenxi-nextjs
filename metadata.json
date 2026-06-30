@@ -1,0 +1,6 @@
+{
+  "name": "媒体智能分析助手",
+  "description": "一个功能强大的单页媒体智能分析工具，支持上传图片、文件和添加网页链接，并利用 agnes-2.0-flash 模型进行多模态内容识别与分析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
