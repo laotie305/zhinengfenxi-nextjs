@@ -80,7 +80,7 @@ export async function POST(req: NextRequest) {
     const body = await req.json();
     const { type, payload } = body;
 
-    const apiKey = process.env.AGNES_API_KEY || "sk-ks4duOMwKB5dttQYf4bvT8bLXwAmtHeYmERoYkVBd9bwtZT3";
+    const apiKey = process.env.AGNES_API_KEY;
     const baseUrl = "https://apihub.agnes-ai.com/v1";
     const modelName = "agnes-2.0-flash";
 
